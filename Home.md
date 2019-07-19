@@ -39,3 +39,5 @@ Dove ha senso cercare materiali?
 * hackster.io
 * instructables.com
 * github
+
+Per la ricerca sul mercato i materiali sono [qui](https://github.com/OfficineArduinoTorino/RuralHack/wiki/Ricerca-sul-mercato)

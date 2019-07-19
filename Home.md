@@ -24,10 +24,10 @@ L'idea era di usare una tecnologia già utilizzata (quella del dissuasore elettr
 **ricerca sul campo per capire se esiste già sul mercato:**  
 I due progetti sopracitati costituiscono parte delle informazioni che la app Quaderno di Campagna deve ricevere come input.
 
-#### Sensore di Alcool portatile per il Palio del Grano
-**Team:** Lorenzo Pellegrino 
-**Circuito / BOM:**   
-**ricerca sul campo per capire se esiste già sul mercato:**  
+#### Sensore di Alcool portatile per il Palio del Grano   
+**Team:** Lorenzo Pellegrino   
+**Circuito / BOM:**     
+**ricerca sul campo per capire se esiste già sul mercato:**    
 
 
 ## Risorse

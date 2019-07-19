@@ -2,7 +2,7 @@
 
 ### Progetti:
 
-#### Monitoraggio del Campo 
+#### [Monitoraggio del Campo](https://github.com/OfficineArduinoTorino/RuralHack/wiki/Monitoraggio-del-Campo) 
 **Team:** Antonio Anzalone, Antonio Molinari,    
 **Circuito / BOM:**   
 **ricerca sul campo per capire se esiste già sul mercato:**   

@@ -23,3 +23,8 @@ L'idea era di usare una tecnologia già utilizzata (quella del dissuasore elettr
 **Circuito / BOM:**   
 **ricerca sul campo per capire se esiste già sul mercato:**  
 I due progetti sopracitati costituiscono parte delle informazioni che la app Quaderno di Campagna deve ricevere come input.
+
+
+## Risorse
+
+Ricerca sul campo basandoti sull'[IoT Service Kit](http://iotservicekit.com/) 

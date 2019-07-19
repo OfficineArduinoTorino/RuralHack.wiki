@@ -27,4 +27,10 @@ I due progetti sopracitati costituiscono parte delle informazioni che la app Qua
 
 ## Risorse
 
-Ricerca sul campo basandoti sull'[IoT Service Kit](http://iotservicekit.com/) fatta da AFI raggiugibile [qui](https://github.com/OfficineArduinoTorino/RuralHack/wiki/Iot-Kit-Grani)
+Ricerca sul campo basandoti sull'[IoT Service Kit](http://iotservicekit.com/) fatta da AFI raggiugibile [qui](https://github.com/OfficineArduinoTorino/RuralHack/wiki/Iot-Kit-Grani)  
+Dove ha senso cercare materiali?
+* google
+* reddit.com
+* hackster.io
+* instructables.com
+* github

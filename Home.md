@@ -1,9 +1,25 @@
 ## CampdiGrano  2019
 
 ### Progetti:
-* Monitoraggio del Campo
-+ crescita della pianta e allettamento
-+ valori del terreno (potassio, azoto, fosforo)
-+ umidità e temperatura del terreno e dell'aria
-+ connettività 3G / NB-IoT / Sigfox per plotting online dei dati
-+ 
+
+#### Monitoraggio del Campo 
+**team**
+**Circuito / BOM**
+**ricerca sul campo per capire se esiste già sul mercato**
+* crescita della pianta e allettamento
+* valori del terreno (potassio, azoto, fosforo)
+* umidità e temperatura del terreno e dell'aria
+* connettività 3G / NB-IoT / Sigfox per plotting online dei dati
+ 
+#### Dissuasore per Cinghiali
+**team**
+**Circuito / BOM**
+**ricerca sul campo per capire se esiste già sul mercato**
+L'idea era di usare una tecnologia già utilizzata (quella del dissuasore elettrico, magari come sensore) e abbinarci un dissuasore sonoro o visivo, oltre che notifica online e monitoraggio
+
+
+#### Diagramma di flusso Quaderno di Campagna
+**team**
+**Circuito / BOM**
+**ricerca sul campo per capire se esiste già sul mercato**
+I due progetti sopracitati costituiscono parte delle informazioni che la app Quaderno di Campagna deve ricevere come input.

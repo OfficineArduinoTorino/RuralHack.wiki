@@ -45,5 +45,19 @@ FARMBOT https://openbuildspartstore.com/blog/openbuilds-vslot-featured-on-farmbo
 
 https://github.com/search?q=farmbook
 
+**Dissuasore per Cinghiali**
+
+https://www.adrirobot.it/sensori/pir_sensor/pir_sensor_hc-sr501_arduino.htm#Caratteristiche_del_sensore 
+
+https://www.conrad.it/p/potente-dissuasore-a-ultrasuoni-per-animali-kemo-m161-191304
+
+http://www.giuseppecaccavale.it/arduino/sensore-ad-ultrasuoni-hc-sr04-arduino/
+
+http://www.digmtechnology.com/gsm-electric-fence-remote-control.html
+
+https://store.mectronica.it/it/repellenti-animali-elettronici-/478-repellente-disturbatore-ultrasuoni-animali-selvatici-alta-potenza-4-trasduttori-12v-dc-4024028031613.html
+
+
+
 
 

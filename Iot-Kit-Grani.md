@@ -1,0 +1,1 @@
+Materiali raccolto da AFI nell'edizione 2019 di Ruralahack / CampdiGrano

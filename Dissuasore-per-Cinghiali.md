@@ -1,7 +1,7 @@
 L'obiettivo prefissato è quello di integrare, con una tecnologia Arduino, i circuiti preesistenti, che perimetrano l'area coltivabile, al fine di limitare e prevenire gli attacchi da parte dei cinghiali. 
 
 Al fine di realizzare il nostro progetto, per quanto riguarda la parte hardware è stato utilizzato uno spezzone di cavo apposito,  utilizzato già consuetamente per recintare i campi, una resistenza da 10 mega, un sistema arduino e un connettore mkr.
-Per la parte software, la  libreria che abbiamo utilizzato è [CapacitiveSensor](https://www.pjrc.com/teensy/td_libs_CapacitiveSensor.html), che permette di creare sensori in grado di rilevare tocco e prossimità, mediante variazioni del campo magnetico in prossimità del veicolo.<a href="http://it.tinypic.com?ref=25zp66x" target="_blank"><img src="http://i63.tinypic.com/25zp66x.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+Per la parte software, la  libreria che abbiamo utilizzato è [CapacitiveSensor](https://www.pjrc.com/teensy/td_libs_CapacitiveSensor.html), che permette di creare sensori in grado di rilevare tocco e prossimità, mediante variazioni del campo magnetico in prossimità del veicolo.<a href="http://it.tinypic.com?ref=25zp66x" target="_blank"><img src="http://i63.tinypic.com/25zp66x.jpg" border="0" width="50%" height="50%" alt="Image and video hosting by TinyPic"></a>
 
 Una parte del cavo è stata saldata alla resistenza che, a sua, volta è stata saldata a un pin,  inserito nel D4. L'altra parte  è stata saldata ad un filo arduino, che in seguito è stato saldato ad un pin inserito in d2.
 Su arduino è stato caricato il seguente codice:

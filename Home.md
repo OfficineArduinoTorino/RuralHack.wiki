@@ -11,7 +11,7 @@
 * umidità e temperatura del terreno e dell'aria
 * connettività 3G / NB-IoT / Sigfox per plotting online dei dati
  
-#### Dissuasore per Cinghiali
+#### [Dissuasore per Cinghiali](https://github.com/OfficineArduinoTorino/RuralHack/wiki/Dissuasore-per-Cinghiali)
 **Team:** Antonio Torre, Luigi Cutolo, Alessandro Greco, Michele Rivello  
 **Circuito / BOM:**   
 **ricerca sul campo per capire se esiste già sul mercato:**  

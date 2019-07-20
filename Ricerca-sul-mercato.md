@@ -1,9 +1,11 @@
 ##  **QUADERNO DI CAMPAGNA**
 
 
-QUADERNO DI CAMPAGNA https://quadernodicampagna.imagelinenetwork.com/
-
-
+**QUADERNO DI CAMPAGNA** 
+* link: https://quadernodicampagna.imagelinenetwork.com/
+* descrizione:
+* pagamento?
+* opensource?
 
 ARDUINO http://www.agrismart.it/2016/07/05/tester-analisi-agricola-arduino/ dispositivo 
 pensato per misurare il contenuto di clorofilla e di azoto presente all’interno dei vegetali.

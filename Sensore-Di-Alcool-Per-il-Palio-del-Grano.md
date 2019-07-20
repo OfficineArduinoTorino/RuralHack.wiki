@@ -1,0 +1,1 @@
+Dispositivo portatile per misurare lo stato alcolemico durante il Palio del Grano
